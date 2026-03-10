@@ -1,0 +1,58 @@
+    body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: 'Arial', sans-serif;
+        background: url('assets/background.png') no-repeat center center fixed;
+        background-size: cover;
+        color: #fff;
+    }
+    .sidebar {
+        height: 100%;
+        width: 220px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: #000; 
+        border-right: 2px solid #d4af37; 
+        padding-top: 40px;
+    }
+
+    .sidebar .btn {
+        width: 180px;
+        margin: 15px auto;
+        display: block;
+        font-size: 16px;
+        text-align: left;
+        padding-left: 20px;
+        background-color: #111; 
+        color: #d4af37; 
+        border: none;
+        transition: all 0.3s;
+    }
+
+    .sidebar .btn:hover {
+        background-color: #d4af37; 
+        color: #000;
+    }
+
+    
+    .content {
+        margin-left: 240px;
+        padding: 40px;
+        background-color: rgba(0, 0, 0, 0.6); 
+        min-height: 100vh;
+    }
+
+    .content h2 {
+        color: #d4af37; 
+    }
+
+    .content p {
+        color: #fff; 
+        font-size: 16px;
+    }
+
+    hr {
+        border-color: #d4af37;
+    }

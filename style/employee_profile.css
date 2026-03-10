@@ -1,0 +1,105 @@
+body { 
+    background-color: #f5f5f5; 
+    font-family: 'Segoe UI', sans-serif; 
+}
+
+.masthead { 
+    background: linear-gradient(90deg, #000 0%, #1a5490 100%); 
+     padding:20px; 
+     border-bottom:4px solid #D4AF37; 
+    color:#fff; 
+        
+}
+.masthead h3 { 
+    color:#D4AF37; 
+    margin:0; 
+        
+}
+
+.container { 
+    margin-top:30px; 
+    max-width:600px; 
+        
+}
+
+.form-box { 
+    background:#fff; 
+    padding:30px; 
+    border-radius:8px; 
+    box-shadow:0 2px 8px rgba(0,0,0,.1); 
+    border-left:6px solid #1a5490; 
+
+}
+
+.form-box h2 { 
+    color:#1a5490; 
+    margin-bottom:25px; 
+
+}
+
+.form-group label { 
+    font-weight:bold; 
+    color:#333; 
+
+}
+.form-control { 
+    border:1px solid #ddd; 
+    border-radius:4px; 
+    padding:10px; 
+
+}
+
+.form-control:focus { 
+    border-color:#1a5490; 
+    box-shadow:0 0 5px rgba(26,84,144,.2); 
+
+}
+
+.btn-save { 
+    background:#1a5490; 
+    color:#fff; 
+    border:none; 
+    padding:10px 30px; 
+    border-radius:4px; 
+    font-weight:bold; 
+    transition:background 0.3s; 
+
+}
+
+.btn-save:hover { 
+    background:#0d2d52; 
+    color:#fff; 
+    text-decoration:none; 
+
+}
+
+.btn-back { 
+    background:#6c757d; 
+    color:#fff; 
+    border:none; 
+    padding:10px 30px; 
+    border-radius:4px; 
+    text-decoration:none; 
+    margin-left:10px;
+    transition: background 0.3s;
+
+}
+
+.btn-back:hover { 
+    background:#5a6268; 
+    text-decoration:none; 
+
+}
+.alert { 
+    border-radius:4px; 
+    margin-bottom:20px; 
+
+}
+img.profile-pic { 
+    width:120px; 
+    height:120px; 
+    border-radius:50%; 
+    margin-bottom:10px; 
+    object-fit:cover; 
+
+}

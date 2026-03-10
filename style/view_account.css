@@ -1,0 +1,26 @@
+body {
+    background-color: #111;
+    color: #fff;
+}
+.container {
+    background: #fff;
+    color: #111;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+h2 {
+    color: #d4af37;
+}
+label {
+    color: #111;
+}
+.btn-success {
+    background: #d4af37;
+    color: #111;
+    border: none;
+}
+.btn-danger {
+    background: #8b0000;
+    border: none;
+}

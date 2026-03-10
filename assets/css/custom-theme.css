@@ -1,0 +1,85 @@
+body {
+    background: #ffffff;
+    color: #000;
+    font-family: "Segoe UI", Tahoma, Arial;
+}
+
+.main-box {
+    margin-top: 30px;
+    padding: 25px;
+    background: #fff;
+    border: 2px solid #d4af37;
+}
+
+.title {
+    font-weight: bold;
+    color: #000;
+}
+
+/* GOLD COLOR */
+hr {
+    border-top: 2px solid #d4af37;
+}
+
+/* BUTTONS */
+.btn-success {
+    background: #d4af37;
+    border-color: #b8962e;
+    color: #000;
+    font-weight: bold;
+}
+
+.btn-success:hover {
+    background: #b8962e;
+    color: #fff;
+}
+
+.btn-primary {
+    background: #000;
+    border-color: #000;
+}
+
+.btn-primary:hover {
+    background: #333;
+}
+
+/* TABLE */
+.table thead {
+    background: #000;
+    color: #d4af37;
+}
+
+.table tbody tr:hover {
+    background: #f9f6ef;
+}
+
+/* MODAL */
+.modal-header {
+    background: #000;
+    color: #d4af37;
+    border-bottom: 2px solid #d4af37;
+}
+
+.modal-content {
+    border: 2px solid #d4af37;
+}
+
+/* FORMS */
+.form-control {
+    border: 1px solid #d4af37;
+}
+
+.form-control:focus {
+    border-color: #000;
+    box-shadow: none;
+}
+
+/* LINKS */
+a {
+    color: #000;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #d4af37;
+}
